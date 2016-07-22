@@ -10,3 +10,9 @@ Follow the instructions at [Digital Ocean](https://www.digitalocean.com/communit
 
     sudo apt-get install golang
 
+Add the following to your HOME/.profile file
+
+    export GOPATH=$HOME/go
+
+## Install the calculation back end
+

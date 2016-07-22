@@ -34,3 +34,12 @@ Next, from your home directory:
     npm start
 
 This will start a server that will build the needed assets for the front end. You can kill the server, using `Ctrl-C`, once it has built the assets, as the Go-based server will host all of them for us.
+
+## Load the measure bundle into the database
+
+### Install Ruby
+
+Get all of the dependencies needed to build ruby:
+
+    sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
+

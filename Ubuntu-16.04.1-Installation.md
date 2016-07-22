@@ -16,3 +16,4 @@ Add the following to your HOME/.profile file
 
 ## Install the calculation back end
 
+Follow the instructions at the [node-cqm-engine wiki](https://github.com/mitre/node-cqm-engine/wiki/Ubuntu-16.04.1-Installation).

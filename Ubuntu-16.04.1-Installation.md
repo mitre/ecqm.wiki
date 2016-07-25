@@ -57,7 +57,8 @@ Get the dependencies for the measure loading software:
     sudo gem install health-data-standards
     sudo gem install highline
 
-Go to the ecqm folder and run the measure loader:
+Go to the ecqm folder and run the measure loader. You will need an NLM account in order to complete this step and load value sets from the VSAC service. Register for an account at: https://uts.nlm.nih.gov/home.html:
 
     cd $HOME/go/src/github.com/mitre/ecqm
     rake bundle:download_and_install
+

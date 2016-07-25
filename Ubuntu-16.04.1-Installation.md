@@ -43,3 +43,21 @@ Get all of the dependencies needed to build ruby:
 
     sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
 
+Download and build the ruby install:
+
+    wget http://ftp.ruby-lang.org/pub/ruby/2.3/ruby-2.3.1.tar.gz
+    tar -xzvf ruby-2.3.1.tar.gz
+    cd ruby-2.3.1/
+    ./configure
+    make
+    sudo make install
+
+Get the dependencies for the measure loading software:
+
+    sudo gem install health-data-standards
+    sudo gem install highline
+
+Go to the ecqm folder and run the measure loader:
+
+    cd $HOME/go/src/github.com/mitre/ecqm
+    rake bundle:download_and_install

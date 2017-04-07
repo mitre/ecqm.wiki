@@ -36,29 +36,6 @@ Next, from your home directory:
 This will start a server that will build the needed assets for the front end. You can kill the server, using `Ctrl-C`, once it has built the assets, as the Go-based server will host all of them for us.
 
 ## Load the measure bundle into the database
+Follow the instructions on the [node-cqm-engine wiki](https://github.com/mitre/node-cqm-engine/wiki/Ubuntu-16.04.1-Installation)
 
-### Install Ruby
-
-Get all of the dependencies needed to build ruby:
-
-    sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
-
-Download and build the ruby install:
-
-    wget http://ftp.ruby-lang.org/pub/ruby/2.3/ruby-2.3.1.tar.gz
-    tar -xzvf ruby-2.3.1.tar.gz
-    cd ruby-2.3.1/
-    ./configure
-    make
-    sudo make install
-
-Get the dependencies for the measure loading software:
-
-    sudo gem install health-data-standards
-    sudo gem install highline
-
-Go to the ecqm folder and run the measure loader. You will need an NLM account in order to complete this step and load value sets from the VSAC service. Register for an account at: https://uts.nlm.nih.gov/home.html:
-
-    cd $HOME/go/src/github.com/mitre/ecqm
-    rake bundle:download_and_install
 
